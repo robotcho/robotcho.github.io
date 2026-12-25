@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>robotcho</title>
+
+  <!-- Nhúng LaTeX.css -->
+  <link rel="stylesheet" href="https://latex.vercel.app/style.css" />
+
+  <!-- Tự động bật/tắt Dark Mode theo thiết bị -->
+  <script>
+    (function () {
+      const darkMedia = window.matchMedia("(prefers-color-scheme: dark)");
+      const applyTheme = (isDark) => {
+        document.documentElement.classList.toggle("latex-dark", isDark);
+      };
+      applyTheme(darkMedia.matches);
+      darkMedia.addEventListener("change", (e) => applyTheme(e.matches));
+    })();
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1>Tiêu đề bài viết / Trang chủ</h1>
+    <p class="author">Tên của bạn <br />Tháng 12, 2026</p>
+  </header>
+
+  <div class="abstract">
+    <h2>Tóm tắt</h2>
+    <p>Trang web tối giản sử dụng trực tiếp font gốc của LaTeX.css và tự động chuyển đổi sáng/tối theo thiết bị.</p>
+  </div>
+
+  <main>
+    <article>
+      <h2>1. Giới thiệu</h2>
+      <p>Nội dung văn bản của bạn ở đây.</p>
+    </article>
+  </main>
+</body>
+</html>
